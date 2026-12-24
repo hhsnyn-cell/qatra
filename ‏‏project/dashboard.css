@@ -1,0 +1,388 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f9ff;
+    font-family: Arial, sans-serif;
+    color: #0c4a6e;
+}
+
+/* الشريط العلوي */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 15px 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.navbar h1 {
+    margin: 0;
+    color: #0284c7;
+    font-size: 32px;
+}
+
+/* زر تسجيل الخروج */
+
+#logoutBtn {
+    background-color: white;
+    color: #dc2626;
+    border: 2px solid #dc2626;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#logoutBtn:hover {
+    background-color: #dc2626;
+    color: white;
+}
+
+/* المحتوى الرئيسي */
+
+.dashboard-container {
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.dashboard-container > h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.dashboard-container > p {
+    text-align: center;
+    color: #64748b;
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+/* قسم الإحصائيات */
+
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-card h3 {
+    font-size: 20px;
+    margin: 0 0 15px;
+}
+
+.stat-card span {
+    font-size: 38px;
+    font-weight: bold;
+}
+
+#totalPoints {
+    color: #0284c7;
+}
+
+#availablePoints {
+    color: #16a34a;
+}
+
+#emptyPoints {
+    color: #dc2626;
+}
+#nothingPionts{
+    color:#334155;
+}
+
+/* نموذج إضافة نقطة توزيع */
+
+.form-section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.form-section h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+#waterForm {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: inherit;
+    background-color: white;
+    color: #334155;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #0284c7;
+    box-shadow: 0 0 8px rgba(2, 132, 199, 0.2);
+}
+
+/* زر إضافة نقطة */
+
+#saveBtn {
+    background-color: #0284c7;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+#saveBtn:hover {
+    background-color: #0369a1;
+}
+
+/* قسم إدارة النقاط */
+
+.management-section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.management-section h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+#pointsContainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* بطاقات نقاط التوزيع */
+
+.point-card {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    padding: 20px;
+    transition: 0.3s;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.point-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.point-card h3 {
+    margin-top: 0;
+    font-size: 21px;
+}
+
+.point-card p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* حالات المياه */
+
+.status {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.available {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.soon {
+    background-color: #fef3c7;
+    color: #a16207;
+}
+
+.empty {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+.nothing {
+    background-color: #f0f2f6;
+    color:#334155;
+
+}
+
+/* أزرار التعديل والحذف */
+
+.card-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.edit-btn,
+.delete-btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.edit-btn {
+    background-color: #0284c7;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #0369a1;
+}
+
+.delete-btn {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.delete-btn:hover {
+    background-color: #dc2626;
+    color: white;
+}
+
+/* التجاوب مع الأجهزة اللوحية */
+
+@media (max-width: 900px) {
+
+    .dashboard-container {
+        margin: 30px auto;
+    }
+
+    .statistics {
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 18px;
+    }
+
+    .stat-card h3 {
+        font-size: 17px;
+    }
+
+    .stat-card span {
+        font-size: 30px;
+    }
+
+}
+
+/* التجاوب مع الهواتف */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .navbar {
+        padding: 15px;
+    }
+
+    .navbar h1 {
+        font-size: 24px;
+    }
+
+    #logoutBtn {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+
+    .dashboard-container > h2 {
+        font-size: 25px;
+    }
+
+    .dashboard-container > p {
+        font-size: 16px;
+    }
+
+    .statistics {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .stat-card {
+        padding: 20px;
+    }
+
+    .form-section,
+    .management-section {
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    .form-section h2,
+    .management-section h2 {
+        font-size: 21px;
+    }
+
+    #pointsContainer {
+        grid-template-columns: 1fr;
+    }
+
+    input,
+    select {
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    #saveBtn {
+        font-size: 16px;
+    }
+
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>قطرة | نقاط توزيع المياه</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <h1>💧 قطرة</h1>
+
+<button class="login-btn" onclick="window.location.href='login.html'">
+    تسجيل الدخول
+</button>
+
+</header>
+
+<div class="hero">
+
+    <h2>نقاط توزيع المياه في قطاع غزة</h2>
+
+    <p>
+        ابحث عن أقرب نقطة لتوزيع المياه
+        وتعرف على مواعيد التوزيع وحالة توفر المياه.
+    </p>
+
+    <button class="show-btn">
+        عرض نقاط المياه
+    </button>
+
+</div>
+<section class="water-section">
+
+    <h2>نقاط توزيع المياه</h2>
+
+    <!-- قسم البحث -->
+
+    <div class="search-box">
+
+        <select id="areaSelect">
+
+            <option value="all">جميع المناطق</option>
+            <option value="النصيرات">النصيرات</option>
+            <option value="دير البلح">دير البلح</option>
+            <option value="البريج">البريج</option>
+            <option value="المغازي">المغازي</option>
+            <option value="غزة">غزة</option>
+            <option value="خانيونس">خانيونس</option>
+            <option value="رفح">رفح</option>
+
+        </select>
+        <!-- فلترة حسب نوع المياه -->
+
+<select id="typeSelect">
+
+    <option value="all">جميع أنواع المياه</option>
+    <option value="مياه شرب">مياه شرب</option>
+    <option value="مياه استخدام منزلي">مياه استخدام منزلي</option>
+
+</select>
+
+<!-- فلترة حسب حالة المياه -->
+
+<select id="statusSelect">
+
+    <option value="all">جميع الحالات</option>
+
+    <option value="available">متوفرة</option>
+
+    <option value="soon">قريباً</option>
+
+    <option value="empty">نفدت المياه</option>
+
+    <option value="nothing">لن تأتي اليوم</option>
+
+</select>
+
+        <button id="searchBtn">بحث</button>
+        <button id="resetBtn" type="button">
+         إعادة تعيين
+</button>
+
+    </div>
+    <p id="resultsCount"></p>
+
+    <p>بيانات تجريبية لأغراض المشروع</p>
+    <p id="noResults" hidden>
+    لا توجد نقاط مياه مسجلة في هذه المنطقة
+</p>
+
+    <!-- حاوية البطاقات -->
+
+
+<div class="water-cards" id="cardsContainer"></div>
+
+
+</section>
+<script src="script.js"></script>
+
+</body>
+</html>

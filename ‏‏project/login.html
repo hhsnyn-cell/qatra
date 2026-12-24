@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>قطرة | تسجيل الدخول</title>
+
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <!-- حاوية تسجيل الدخول -->
+
+    <main class="login-container">
+
+        <h1>💧 قطرة</h1>
+
+        <h2>تسجيل الدخول</h2>
+
+        <p>تسجيل دخول المسؤول لإدارة نقاط المياه</p>
+
+        <!-- نموذج تسجيل الدخول -->
+
+        <form id="loginForm" method="post">
+
+            <!-- البريد الإلكتروني -->
+
+            <div class="input-group">
+
+                <label for="email">
+                    البريد الإلكتروني
+                </label>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="أدخل البريد الإلكتروني"
+                       autocomplete="username"
+                       required>
+
+            </div>
+
+            <!-- كلمة المرور -->
+
+            <div class="input-group">
+
+                <label for="password">
+                    كلمة المرور
+                </label>
+
+                <input type="password"
+                       id="password"
+                       name="password"
+                       placeholder="أدخل كلمة المرور"
+                       autocomplete="current-password"
+                       required>
+
+            </div>
+
+            <!-- رسالة الخطأ -->
+
+            <p id="errorMessage" role="alert" hidden>
+                البريد الإلكتروني أو كلمة المرور غير صحيحة
+            </p>
+
+            <!-- زر تسجيل الدخول -->
+
+            <button type="submit">
+                تسجيل الدخول
+            </button>
+
+        </form>
+
+        <!-- العودة للصفحة الرئيسية -->
+
+        <a href="Qatra.html" class="back-link">
+            العودة إلى الصفحة الرئيسية
+        </a>
+
+    </main>
+
+    <script src="login.js"></script>
+
+</body>
+
+</html>

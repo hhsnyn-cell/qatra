@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>قطرة | لوحة التحكم</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body>
+
+    <!-- الشريط العلوي -->
+
+    <header class="navbar">
+
+        <h1>💧 قطرة</h1>
+
+        <button id="logoutBtn" type="button">
+            تسجيل الخروج
+        </button>
+
+    </header>
+
+
+    <!-- المحتوى الرئيسي -->
+
+    <main class="dashboard-container">
+
+        <h2>لوحة تحكم المسؤول</h2>
+
+        <p>إدارة ومتابعة نقاط توزيع المياه</p>
+
+
+        <!-- قسم الإحصائيات -->
+
+        <section class="statistics">
+
+            <div class="stat-card">
+
+                <h3>إجمالي النقاط</h3>
+
+                <span id="totalPoints">0</span>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <h3>المياه المتوفرة</h3>
+
+                <span id="availablePoints">0</span>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <h3>نفدت المياه</h3>
+
+                <span id="emptyPoints">0</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- قسم إضافة نقطة توزيع -->
+
+        <section class="form-section">
+
+            <h2>إضافة نقطة توزيع جديدة</h2>
+
+            <form id="waterForm">
+
+                <!-- اسم النقطة -->
+
+                <label for="pointName">
+                    اسم نقطة التوزيع
+                </label>
+
+                <input type="text"
+                       id="pointName"
+                       placeholder="أدخل اسم النقطة"
+                       required>
+
+
+                <!-- المنطقة -->
+
+                <label for="pointArea">
+                    المنطقة
+                </label>
+
+                <select id="pointArea" required>
+
+                    <option value="">اختر المنطقة</option>
+
+                    <option value="النصيرات">
+                        النصيرات
+                    </option>
+
+                    <option value="دير البلح">
+                        دير البلح
+                    </option>
+
+                    <option value="البريج">
+                        البريج
+                    </option>
+
+                    <option value="المغازي">
+                        المغازي
+                    </option>
+                    <option value="غزة">
+                        غزة
+                    </option>
+
+
+                </select>
+
+
+                <!-- موعد التوزيع -->
+
+                <label for="pointTime">
+                    موعد التوزيع
+                </label>
+
+                <input type="time"
+                       id="pointTime"
+                       required>
+
+
+                <!-- نوع المياه -->
+
+                <label for="waterType">
+                    نوع المياه
+                </label>
+
+                <select id="waterType" required>
+
+                    <option value="">اختر نوع المياه</option>
+
+                    <option value="مياه شرب">
+                        مياه شرب
+                    </option>
+
+                    <option value="مياه استخدام منزلي">
+                        مياه استخدام منزلي
+                    </option>
+
+                </select>
+
+
+                <!-- حالة المياه -->
+
+                <label for="pointStatus">
+                    حالة المياه
+                </label>
+
+                <select id="pointStatus" required>
+
+                    <option value="">اختر الحالة</option>
+
+                    <option value="available">
+                        متوفرة
+                    </option>
+
+                    <option value="soon">
+                        قريبًا
+                    </option>
+
+                    <option value="empty">
+                        نفدت المياه
+                    </option>
+                    <option value="nothing">
+                        لن تأتي اليوم
+                    </option>
+
+                </select>
+
+
+                <!-- زر الإضافة -->
+
+                <button type="submit" id="saveBtn">
+
+                    إضافة نقطة توزيع
+
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- قسم إدارة النقاط -->
+
+        <section class="management-section">
+
+            <h2>إدارة نقاط التوزيع</h2>
+
+            <div id="pointsContainer"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ربط ملف الجافاسكربت -->
+
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>

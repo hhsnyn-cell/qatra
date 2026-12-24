@@ -1,0 +1,342 @@
+body {
+    background-color: #f0f9ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #0284c7;
+    font-size: 45px;
+}
+
+h2 {
+    color: #0c4a6e;
+    font-size: 30px;
+}
+
+p {
+    color: #64748b;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+button {
+    background-color: #0284c7;
+    color: white;
+    font-size: 18px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0369a1;
+}
+
+/* تصميم الشريط العلوي */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: white;
+    padding: 15px 30px;
+    border-radius: 15px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* تصميم شعار الموقع */
+
+.navbar h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* تصميم زر تسجيل الدخول */
+
+.login-btn {
+    background-color: white;
+    color: #0284c7;
+    border: 2px solid #0284c7;
+    padding: 10px 20px;
+    font-size: 16px;
+}
+
+.login-btn:hover {
+    background-color: #0284c7;
+    color: white;
+}
+
+/* تصميم القسم الرئيسي */
+
+.hero {
+    background-color: white;
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 50px 30px;
+    border-radius: 20px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* تصميم زر عرض نقاط المياه */
+
+.show-btn {
+    margin-top: 20px;
+}
+
+/* تصميم شاشات الهواتف */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .navbar {
+        padding: 12px;
+    }
+
+    .navbar h1 {
+        font-size: 24px;
+    }
+
+    .login-btn {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+
+    .hero {
+        margin: 30px auto;
+        padding: 25px 15px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+}
+/* قسم نقاط المياه */
+
+.water-section {
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* قسم البحث */
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+/* القائمة المنسدلة */
+
+select {
+    padding: 12px;
+    width: 250px;
+    max-width: 100%;
+    min-width: 0;
+    font-size: 17px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background-color: white;
+    color: #0c4a6e;
+    cursor: pointer;
+}
+
+/* ترتيب البطاقات */
+
+.water-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* تصميم البطاقة الواحدة */
+
+.water-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: right;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+/* حركة البطاقة عند مرور الماوس */
+
+.water-card:hover {
+    transform: translateY(-5px);
+}
+
+/* عنوان البطاقة */
+
+.water-card h3 {
+    color: #0c4a6e;
+    font-size: 22px;
+    margin-top: 0;
+}
+
+/* النصوص داخل البطاقة */
+
+.water-card p {
+    font-size: 16px;
+}
+
+/* التصميم المشترك لحالات المياه */
+
+.status {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+/* المياه متوفرة */
+
+.available {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+/* التوزيع قريباً */
+
+.upcoming {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+/* نفدت المياه */
+
+.empty {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+.nothing{
+    background-color: #afc0d8;
+    color: #020d14;
+
+}
+
+/* الشاشات المتوسطة */
+
+@media (max-width: 950px) {
+
+    .water-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* شاشات الهواتف */
+
+@media (max-width: 650px) {
+
+    .water-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+.status {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.available {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.soon {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+.empty {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+/* =========================
+   Responsive Design
+   التصميم المتجاوب
+========================= */
+
+/* شاشات التابلت */
+
+@media (max-width: 992px) {
+
+    .water-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* شاشات الهواتف */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .water-cards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .water-card {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    button {
+        font-size: 16px;
+        padding: 12px 20px;
+    }
+
+    select {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+}
